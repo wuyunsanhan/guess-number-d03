@@ -1,0 +1,5 @@
+Main-Class: guess.Main
+Class-Path: lib/javafx-base-21.0.6-win.jar lib/javafx-graphics-21.0.6-win.jar lib/javafx-controls-21.0.6-win.jar lib/gson-2.11.0.jar
+
+
+
